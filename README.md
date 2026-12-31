@@ -43,3 +43,7 @@ A simple autonomous car project built with Arduino that can navigate and avoid o
 This project is based on the tutorial from SunFounder. For detailed assembly instructions and additional information, please visit:
 
 [SunFounder Smart Car Kit V2.0 - Assembly Guide](https://docs.sunfounder.com/projects/3in1-kit-v2/en/latest/car_project/car_assemble.html)
+
+## Disclaimer
+
+Arduino Self-Driving Car is provided **"as is"**, without warranty of any kind. You use it at your own risk, and the authors are not liable for any loss or damage, to the maximum extent permitted by law. It has moving parts, motors and a power supply: build it with care and under adult supervision. Read the full [disclaimer](DISCLAIMER.md).
