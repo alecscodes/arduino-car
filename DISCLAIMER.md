@@ -4,9 +4,25 @@
 
 In this document, "the authors" means the copyright holder and everyone who has contributed to Arduino Self-Driving Car.
 
+## Your agreement
+
+By downloading, installing, running, changing or sharing Arduino Self-Driving Car, you confirm that:
+
+- you have read this disclaimer and the [license](LICENSE), and you accept both;
+- you have checked the code, or had someone check it for you, and decided for yourself that it is suitable and safe for your use;
+- you take the risk of using it, and you will not hold the authors responsible for the result.
+
+**If you do not agree, do not use Arduino Self-Driving Car.**
+
+## Free to use, not for sale
+
+Anyone may use, change and share Arduino Self-Driving Car free of charge, at home or at work. Nobody may sell it or charge money for it, and that includes paid hosting or paid support for it. The exact conditions are in the [license](LICENSE).
+
 ## Specific to this project
 
 This is a hobby and learning project with moving parts, motors and a power supply. It is not a toy, not a certified product and not a safety system. Wrong wiring, short circuits or batteries can cause burns, fire or damage. Obstacle detection can fail. Build and run it under adult supervision, away from people, animals, stairs, roads and valuables, and disconnect the power when you are not using it.
+
+The project is based on a SunFounder tutorial. The license covers only what the authors of this project wrote. Anything that comes from SunFounder keeps its own terms.
 
 ## No warranty
 
@@ -34,10 +50,10 @@ Arduino Self-Driving Car is developed in the authors' own time, offered free of 
 
 ## Third parties
 
-Arduino Self-Driving Car uses or connects to software, services and content made by others. Those have their own terms, and the authors are not responsible for them. Mentioning a product or company does not mean that it endorses this project or is connected to it. The authors are also not responsible for modified versions, forks or copies published by others.
+Arduino Self-Driving Car uses or connects to software, services and content made by others. Those have their own terms, and the authors are not responsible for them. Code written by others keeps its own license, even when it is part of this repository. Mentioning a product or company does not mean that it endorses this project or is connected to it. The authors are also not responsible for modified versions, forks or copies published by others.
 
 ## Limits of this disclaimer
 
 Some laws do not allow certain warranties or liabilities to be excluded, for example liability for intentional harm or gross negligence. Nothing here excludes what cannot legally be excluded. If part of this text is invalid where you live, that part applies as far as the law allows and the rest stays in force.
 
-This notice does not give you a license to the code.
+This document goes together with the [license](LICENSE). If the two conflict on what you may do with the code, the license applies.

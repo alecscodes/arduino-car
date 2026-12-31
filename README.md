@@ -44,6 +44,10 @@ This project is based on the tutorial from SunFounder. For detailed assembly ins
 
 [SunFounder Smart Car Kit V2.0 - Assembly Guide](https://docs.sunfounder.com/projects/3in1-kit-v2/en/latest/car_project/car_assemble.html)
 
+## License
+
+Anyone may use, change and share this project free of charge, at home or at work. **Nobody may sell it** or charge money for it, including paid hosting or support: [MIT License with the Commons Clause](LICENSE).
+
 ## Disclaimer
 
-Arduino Self-Driving Car is provided **"as is"**, without warranty of any kind. You use it at your own risk, and the authors are not liable for any loss or damage, to the maximum extent permitted by law. It has moving parts, motors and a power supply: build it with care and under adult supervision. Read the full [disclaimer](DISCLAIMER.md).
+Arduino Self-Driving Car is provided **"as is"**, without warranty of any kind. You use it at your own risk, and the authors are not liable for any loss or damage, to the maximum extent permitted by law. It has moving parts, motors and a power supply: build it with care and under adult supervision. By installing or running it, you confirm that you have read and accept the [disclaimer](DISCLAIMER.md) and the license, and that you have checked the code yourself. If you do not agree, do not use it.
